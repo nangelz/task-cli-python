@@ -1,0 +1,16 @@
+[
+    {
+        "id": 2,
+        "description": "arroz",
+        "status": "todo",
+        "createdAt": "2026-05-03 21:31:03",
+        "updatedAt": "2026-05-03 21:31:03"
+    },
+    {
+        "id": 3,
+        "description": "coco pelado",
+        "status": "todo",
+        "createdAt": "2026-05-03 21:44:28",
+        "updatedAt": "2026-05-03 21:44:28"
+    }
+]
